@@ -1,0 +1,57 @@
+[
+  {
+    "id": "奶蛋",
+    "value": 2,
+    "asset": "assets/tiles/01-奶蛋.png"
+  },
+  {
+    "id": "奶豆",
+    "value": 4,
+    "asset": "assets/tiles/02-奶豆.png"
+  },
+  {
+    "id": "小奶蛙",
+    "value": 8,
+    "asset": "assets/tiles/03-小奶蛙.png"
+  },
+  {
+    "id": "奶鼠",
+    "value": 16,
+    "asset": "assets/tiles/04-奶鼠.png"
+  },
+  {
+    "id": "奶猫",
+    "value": 32,
+    "asset": "assets/tiles/05-奶猫.png"
+  },
+  {
+    "id": "奶狗",
+    "value": 64,
+    "asset": "assets/tiles/06-奶狗.png"
+  },
+  {
+    "id": "奶鸡",
+    "value": 128,
+    "asset": "assets/tiles/07-奶鸡.png"
+  },
+  {
+    "id": "奶兔",
+    "value": 256,
+    "asset": "assets/tiles/08-奶兔.png"
+  },
+  {
+    "id": "豆奶",
+    "value": 512,
+    "asset": "assets/tiles/09-豆奶.png"
+  },
+  {
+    "id": "奶蛙",
+    "value": 1024,
+    "asset": "assets/tiles/10-奶蛙.png"
+  },
+  {
+    "id": "西格玛奶蛙",
+    "value": 2048,
+    "asset": "assets/tiles/11-西格玛奶蛙.png"
+  }
+]

@@ -1,0 +1,162 @@
+{
+  "source": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-35bfc127-f032-4a4e-9bd3-6603505a738e.jpg",
+  "imageSize": [
+    1206,
+    1269
+  ],
+  "crops": [
+    {
+      "id": "03-小奶蛙",
+      "sourceBox": [
+        405,
+        385,
+        575,
+        590
+      ],
+      "file": "assets/reference-cuts/03-小奶蛙.png",
+      "size": [
+        149,
+        148
+      ],
+      "alpha": "transparent",
+      "sourceCrop": "assets/reference-crops/03-小奶蛙.jpg",
+      "gameFile": "assets/tiles/03-小奶蛙.png"
+    },
+    {
+      "id": "04-奶鼠",
+      "sourceBox": [
+        790,
+        385,
+        970,
+        590
+      ],
+      "file": "assets/reference-cuts/04-奶鼠.png",
+      "size": [
+        155,
+        163
+      ],
+      "alpha": "transparent",
+      "sourceCrop": "assets/reference-crops/04-奶鼠.jpg",
+      "gameFile": "assets/tiles/04-奶鼠.png"
+    },
+    {
+      "id": "05-奶猫",
+      "sourceBox": [
+        405,
+        775,
+        590,
+        980
+      ],
+      "file": "assets/reference-cuts/05-奶猫.png",
+      "size": [
+        152,
+        208
+      ],
+      "alpha": "transparent",
+      "sourceCrop": "assets/reference-crops/05-奶猫.jpg",
+      "gameFile": "assets/tiles/05-奶猫.png"
+    },
+    {
+      "id": "06-奶狗",
+      "sourceBox": [
+        405,
+        575,
+        585,
+        785
+      ],
+      "file": "assets/reference-cuts/06-奶狗.png",
+      "size": [
+        164,
+        162
+      ],
+      "alpha": "transparent",
+      "sourceCrop": "assets/reference-crops/06-奶狗.jpg",
+      "gameFile": "assets/tiles/06-奶狗.png"
+    },
+    {
+      "id": "07-奶鸡",
+      "sourceBox": [
+        20,
+        775,
+        195,
+        980
+      ],
+      "file": "assets/reference-cuts/07-奶鸡.png",
+      "size": [
+        161,
+        220
+      ],
+      "alpha": "transparent",
+      "sourceCrop": "assets/reference-crops/07-奶鸡.jpg",
+      "gameFile": "assets/tiles/07-奶鸡.png"
+    },
+    {
+      "id": "08-奶兔",
+      "sourceBox": [
+        405,
+        970,
+        595,
+        1190
+      ],
+      "file": "assets/reference-cuts/08-奶兔.png",
+      "size": [
+        149,
+        236
+      ],
+      "alpha": "transparent",
+      "sourceCrop": "assets/reference-crops/08-奶兔.jpg",
+      "gameFile": "assets/tiles/08-奶兔.png"
+    },
+    {
+      "id": "09-豆奶",
+      "sourceBox": [
+        20,
+        970,
+        195,
+        1190
+      ],
+      "file": "assets/reference-cuts/09-豆奶.png",
+      "size": [
+        137,
+        236
+      ],
+      "alpha": "transparent",
+      "sourceCrop": "assets/reference-crops/09-豆奶.jpg",
+      "gameFile": "assets/tiles/09-豆奶.png"
+    },
+    {
+      "id": "10-奶蛙",
+      "sourceBox": [
+        95,
+        90,
+        255,
+        355
+      ],
+      "file": "assets/reference-cuts/10-奶蛙.png",
+      "size": [
+        164,
+        231
+      ],
+      "alpha": "transparent",
+      "sourceCrop": "assets/reference-crops/10-奶蛙.jpg",
+      "gameFile": "assets/tiles/10-奶蛙.png"
+    },
+    {
+      "id": "11-西格玛奶蛙",
+      "sourceBox": [
+        790,
+        1120,
+        960,
+        1269
+      ],
+      "file": "assets/reference-cuts/11-西格玛奶蛙.png",
+      "size": [
+        164,
+        131
+      ],
+      "alpha": "transparent",
+      "sourceCrop": "assets/reference-crops/11-西格玛奶蛙.jpg",
+      "gameFile": "assets/tiles/11-西格玛奶蛙.png"
+    }
+  ]
+}

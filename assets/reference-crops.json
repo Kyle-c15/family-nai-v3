@@ -1,0 +1,108 @@
+{
+  "source": "C:\\Users\\admin\\AppData\\Local\\Temp\\codex-clipboard-35bfc127-f032-4a4e-9bd3-6603505a738e.jpg",
+  "image_size": [
+    1206,
+    1269
+  ],
+  "crops": [
+    {
+      "id": "03-小奶蛙",
+      "box": [
+        418,
+        390,
+        596,
+        581
+      ],
+      "file": "assets/reference-crops/03-小奶蛙.jpg",
+      "referenceFile": "assets/reference-crops/03-小奶蛙.jpg"
+    },
+    {
+      "id": "04-奶鼠",
+      "box": [
+        800,
+        390,
+        976,
+        581
+      ],
+      "file": "assets/reference-crops/04-奶鼠.jpg",
+      "referenceFile": "assets/reference-crops/04-奶鼠.jpg"
+    },
+    {
+      "id": "05-奶猫",
+      "box": [
+        433,
+        785,
+        606,
+        973
+      ],
+      "file": "assets/reference-crops/05-奶猫.jpg",
+      "referenceFile": "assets/reference-crops/05-奶猫.jpg"
+    },
+    {
+      "id": "06-奶狗",
+      "box": [
+        413,
+        579,
+        607,
+        786
+      ],
+      "file": "assets/reference-crops/06-奶狗.jpg",
+      "referenceFile": "assets/reference-crops/06-奶狗.jpg"
+    },
+    {
+      "id": "07-奶鸡",
+      "box": [
+        35,
+        780,
+        220,
+        975
+      ],
+      "file": "assets/reference-crops/07-奶鸡.jpg",
+      "referenceFile": "assets/reference-crops/07-奶鸡.jpg"
+    },
+    {
+      "id": "08-奶兔",
+      "box": [
+        451,
+        976,
+        610,
+        1187
+      ],
+      "file": "assets/reference-crops/08-奶兔.jpg",
+      "referenceFile": "assets/reference-crops/08-奶兔.jpg"
+    },
+    {
+      "id": "09-豆奶",
+      "box": [
+        33,
+        970,
+        216,
+        1183
+      ],
+      "file": "assets/reference-crops/09-豆奶.jpg",
+      "referenceFile": "assets/reference-crops/09-豆奶.jpg"
+    },
+    {
+      "id": "10-奶蛙",
+      "box": [
+        800,
+        1120,
+        979,
+        1207
+      ],
+      "file": "assets/reference-crops/10-奶蛙.jpg",
+      "referenceFile": "assets/reference-crops/10-奶蛙.jpg"
+    },
+    {
+      "id": "11-西格玛奶蛙",
+      "box": [
+        780,
+        1117,
+        1000,
+        1207
+      ],
+      "file": "assets/reference-crops/11-西格玛奶蛙.jpg",
+      "referenceFile": "assets/reference-crops/11-西格玛奶蛙.jpg"
+    }
+  ]
+}
